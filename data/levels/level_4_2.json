@@ -1,0 +1,143 @@
+{
+  "id": "4.2",
+  "act": 4,
+  "actname": "The Astronomy Tower",
+  "title": "Crew Assignment",
+  "type": "BIPARTITE",
+  "concept": "Bipartite check with BFS two-colouring",
+  "background": "act4",
+  "objective": "Colour the crew with BFS so every conflict joins different teams, then find the conflict that breaks it.",
+  "complexity": "O(V + E) with BFS over adjacency lists.",
+  "directed": 0,
+  "showweights": 0,
+  "source": 0,
+  "target": -1,
+  "mistakes": 4,
+  "expect_cycle_a": 0,
+  "expect_cycle_b": 1,
+  "story": "Eight crew members, two teams: Crimson and Azure. A line between two names means they refuse to work together, so they must be on different teams. Then a late grudge appears...",
+  "explain": "A graph is bipartite exactly when it has no odd cycle. BFS gives the start vertex one colour and every newly discovered neighbour the opposite colour. If an edge ever joins two vertices of the same colour, the BFS tree paths plus that edge form an odd cycle, which proves the graph is not bipartite.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Two banners, two teams. Rivals can never share a banner."
+    },
+    {
+      "speaker": "Rook",
+      "text": "Colour by BFS layers: odd layers one team, even layers the other."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "Three rivals in a ring... and your teams fall apart."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 100,
+      "y": 300,
+      "label": "Raven"
+    },
+    {
+      "id": 1,
+      "x": 300,
+      "y": 130,
+      "label": "Fox"
+    },
+    {
+      "id": 2,
+      "x": 520,
+      "y": 110,
+      "label": "Wren"
+    },
+    {
+      "id": 3,
+      "x": 300,
+      "y": 470,
+      "label": "Badger"
+    },
+    {
+      "id": 4,
+      "x": 520,
+      "y": 300,
+      "label": "Otter"
+    },
+    {
+      "id": 5,
+      "x": 740,
+      "y": 130,
+      "label": "Lynx"
+    },
+    {
+      "id": 6,
+      "x": 520,
+      "y": 500,
+      "label": "Hawk"
+    },
+    {
+      "id": 7,
+      "x": 900,
+      "y": 330,
+      "label": "Moth"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 1
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "weight": 1
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": 1
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "weight": 1
+    }
+  ],
+  "extra": [
+    {
+      "from": 2,
+      "to": 4,
+      "weight": 1
+    }
+  ]
+}

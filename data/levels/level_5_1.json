@@ -1,0 +1,141 @@
+{
+  "id": "5.1",
+  "act": 5,
+  "actname": "The Final Vault",
+  "title": "Find the Weak Point",
+  "type": "CUTS",
+  "concept": "Articulation points and bridges with DFS low-link values",
+  "background": "act5",
+  "objective": "Step through the DFS low-link scan, then select every articulation point and every bridge.",
+  "complexity": "O(V + E): one DFS computes every disc and low value.",
+  "directed": 0,
+  "showweights": 0,
+  "source": 0,
+  "target": -1,
+  "mistakes": 4,
+  "expect_count": 4,
+  "story": "The Warden has sealed the Great Hall. To break his net, Rook must find the weak points: halls and corridors whose loss would split the network in two. DFS discovery times and low-links reveal them.",
+  "explain": "low[v] is the smallest discovery time reachable from v's subtree using tree edges downward and at most one back edge. A tree edge (u, v) is a bridge when low[v] > disc[u]. A non-root u is an articulation point when some child v has low[v] >= disc[u]; the DFS root is one when it has two or more DFS children. The Validator re-checks every answer by removing it and recounting components.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Remove a weak hall and the castle falls apart into pieces."
+    },
+    {
+      "speaker": "Rook",
+      "text": "low[child] >= disc[parent] for a cut hall... low[child] > disc[parent] for a bridge."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "You will never find the cracks in my net."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 80,
+      "y": 300,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 230,
+      "y": 130,
+      "label": "Hall of Keys"
+    },
+    {
+      "id": 2,
+      "x": 230,
+      "y": 470,
+      "label": "Mirror Room"
+    },
+    {
+      "id": 3,
+      "x": 410,
+      "y": 300,
+      "label": "Grand Stair"
+    },
+    {
+      "id": 4,
+      "x": 590,
+      "y": 300,
+      "label": "Gallery"
+    },
+    {
+      "id": 5,
+      "x": 700,
+      "y": 480,
+      "label": "Armoury"
+    },
+    {
+      "id": 6,
+      "x": 760,
+      "y": 130,
+      "label": "Bell Loft"
+    },
+    {
+      "id": 7,
+      "x": 900,
+      "y": 280,
+      "label": "Rooftop"
+    },
+    {
+      "id": 8,
+      "x": 940,
+      "y": 500,
+      "label": "Airfield"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 1
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": 1
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": 1
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "weight": 1
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "weight": 1
+    }
+  ]
+}

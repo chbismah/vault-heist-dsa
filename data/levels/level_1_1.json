@@ -1,0 +1,134 @@
+{
+  "id": "1.1",
+  "act": 1,
+  "actname": "The Grand Entrance",
+  "title": "Map the City",
+  "type": "MAP_CITY",
+  "concept": "Adjacency list, adjacency matrix and edge list",
+  "background": "act1",
+  "objective": "Watch the three representations being built, then answer the owl's intel questions.",
+  "complexity": "List O(V+E) memory, matrix O(V^2) memory and O(1) edge lookup, edge list O(E) memory.",
+  "directed": 0,
+  "showweights": 1,
+  "source": 0,
+  "target": 6,
+  "mistakes": 4,
+  "focus": 4,
+  "pair": [
+    2,
+    4
+  ],
+  "expect_count": 10,
+  "story": "The vault door is still swinging when the bells start to ring. Before Rook can run, Pip the owl drops a stolen survey of the castle grounds. The same streets are written three different ways - learn to read all three.",
+  "explain": "An adjacency list stores each district's neighbours (good for traversals), an adjacency matrix answers 'is there a street between A and B?' in O(1) time but needs V x V cells, and an edge list is a simple list of (from, to, weight) records - perfect for sorting streets in Kruskal or scanning them in Bellman-Ford.",
+  "lines": [
+    {
+      "speaker": "Rook",
+      "text": "The sigil is mine... but every gate is waking up."
+    },
+    {
+      "speaker": "Pip",
+      "text": "Hoo! I stole the gatekeeper's maps. Three copies, three different scripts."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "Run, little thief. Every street you take, I will know."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 90,
+      "y": 300,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 280,
+      "y": 120,
+      "label": "Gatehouse"
+    },
+    {
+      "id": 2,
+      "x": 290,
+      "y": 480,
+      "label": "Courtyard"
+    },
+    {
+      "id": 3,
+      "x": 500,
+      "y": 290,
+      "label": "Clock Tower"
+    },
+    {
+      "id": 4,
+      "x": 700,
+      "y": 110,
+      "label": "Library"
+    },
+    {
+      "id": 5,
+      "x": 710,
+      "y": 480,
+      "label": "Bridge"
+    },
+    {
+      "id": 6,
+      "x": 910,
+      "y": 290,
+      "label": "Airfield"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 4
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 3
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": 5
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "weight": 2
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "weight": 7
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "weight": 3
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "weight": 6
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "weight": 8
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "weight": 4
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 2
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Logic Layer (no SFML)">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logic Layer (no SFML)\Data Structures">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logic Layer (no SFML)\Graph Algorithms">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logic Layer (no SFML)\Game Rules">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Logic Layer (no SFML)\Controller">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics Layer (SFML)">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics Layer (SFML)\Rendering">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000007}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics Layer (SFML)\Screens">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000008}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tests (console)">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-000000000009}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-00000000000a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Docs and Tools">
+      <UniqueIdentifier>{1a7c2b10-0000-4000-8000-00000000000b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\logic\AlgoResult.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\AlgoStep.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\CutAlgorithms.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\FlowAlgorithms.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\Graph.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\IntList.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\IntQueue.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\IntStack.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\LevelData.cpp">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\JsonReader.cpp">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\LevelManager.cpp">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\MinHeap.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\MissionPhase.cpp">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\MissionSession.cpp">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\OrderAlgorithms.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\PathAlgorithms.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\SaveManager.cpp">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\ScoreManager.cpp">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\SpanningTreeAlgorithms.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\StepList.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\TraversalAlgorithms.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\UnionFind.cpp">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\ValidationReport.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\logic\Validator.cpp">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClCompile>
+    <ClCompile Include="src\controller\GameController.cpp">
+      <Filter>Logic Layer (no SFML)\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\AssetManager.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\AudioManager.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\Button.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\GraphRenderer.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\ParticleSystem.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\Slider.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\SpriteAnimation.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\StatePanel.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\UiPainter.cpp">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\BriefingScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\FinaleScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\HowToScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\IntroScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\LevelScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\MapScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\MenuScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\ResultScreen.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\screens\SettingsOverlay.cpp">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClCompile>
+    <ClCompile Include="src\App.cpp">
+      <Filter>Graphics Layer (SFML)</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Graphics Layer (SFML)</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\AlgorithmTests.cpp">
+      <Filter>Tests (console)</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\CampaignTests.cpp">
+      <Filter>Tests (console)</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\EvidenceWriter.cpp">
+      <Filter>Tests (console)</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\TestMain.cpp">
+      <Filter>Tests (console)</Filter>
+    </ClCompile>
+    <ClCompile Include="tests\TestRunner.cpp">
+      <Filter>Tests (console)</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\logic\AlgoResult.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\AlgoStep.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\CutAlgorithms.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\FlowAlgorithms.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\Graph.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\IntList.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\IntQueue.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\IntStack.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\LevelData.h">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\JsonReader.h">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\LevelManager.h">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\MinHeap.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\MissionPhase.h">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\MissionSession.h">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\OrderAlgorithms.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\PathAlgorithms.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\SaveManager.h">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\ScoreManager.h">
+      <Filter>Logic Layer (no SFML)\Game Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\SpanningTreeAlgorithms.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\StepList.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\TraversalAlgorithms.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\UnionFind.h">
+      <Filter>Logic Layer (no SFML)\Data Structures</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\ValidationReport.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\logic\Validator.h">
+      <Filter>Logic Layer (no SFML)\Graph Algorithms</Filter>
+    </ClInclude>
+    <ClInclude Include="src\controller\GameController.h">
+      <Filter>Logic Layer (no SFML)\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\AssetManager.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\AudioManager.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\Button.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\GraphRenderer.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\ParticleSystem.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\Slider.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\SpriteAnimation.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\StatePanel.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\UiPainter.h">
+      <Filter>Graphics Layer (SFML)\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\BriefingScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\FinaleScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\HowToScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\IntroScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\LevelScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\MapScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\MenuScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\ResultScreen.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\screens\SettingsOverlay.h">
+      <Filter>Graphics Layer (SFML)\Screens</Filter>
+    </ClInclude>
+    <ClInclude Include="src\App.h">
+      <Filter>Graphics Layer (SFML)</Filter>
+    </ClInclude>
+    <ClInclude Include="tests\AlgorithmTests.h">
+      <Filter>Tests (console)</Filter>
+    </ClInclude>
+    <ClInclude Include="tests\CampaignTests.h">
+      <Filter>Tests (console)</Filter>
+    </ClInclude>
+    <ClInclude Include="tests\EvidenceWriter.h">
+      <Filter>Tests (console)</Filter>
+    </ClInclude>
+    <ClInclude Include="tests\TestRunner.h">
+      <Filter>Tests (console)</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="data\levels\level_1_1.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_1_2.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_2_1.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_2_2.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_3_1.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_3_2.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_4_1.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_4_2.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_5_1.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="data\levels\level_5_2.json">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="CODE_EXPLANATION.md">
+      <Filter>Docs and Tools</Filter>
+    </None>
+    <None Include="README.md">
+      <Filter>Docs and Tools</Filter>
+    </None>
+    <None Include="docs\EXECUTION_EVIDENCE.md">
+      <Filter>Docs and Tools</Filter>
+    </None>
+    <None Include="docs\TEST_REPORT.md">
+      <Filter>Docs and Tools</Filter>
+    </None>
+    <None Include="tools\build_assets.py">
+      <Filter>Docs and Tools</Filter>
+    </None>
+    <None Include="tools\make_audio.py">
+      <Filter>Docs and Tools</Filter>
+    </None>
+    <None Include="tools\update_vs_project.py">
+      <Filter>Docs and Tools</Filter>
+    </None>
+    <None Include="tools\build_tests.bat">
+      <Filter>Docs and Tools</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,151 @@
+{
+  "id": "2.1",
+  "act": 2,
+  "actname": "The Forbidden Forest",
+  "title": "Fastest Escape",
+  "type": "DIJKSTRA",
+  "concept": "Dijkstra's algorithm with a binary min-heap",
+  "background": "act2",
+  "objective": "Settle districts in order of smallest tentative distance, then walk the shortest route to the Airfield.",
+  "complexity": "O((V + E) log V) with a binary heap and adjacency lists. Weights must be non-negative.",
+  "directed": 0,
+  "showweights": 1,
+  "source": 0,
+  "target": 7,
+  "mistakes": 4,
+  "expect_cost": 16,
+  "story": "The forest paths twist in the moonlight. Each path costs time, and every minute raises the Warden's heat. A hidden tunnel costs nothing at all - and the old mine collapsed years ago. Plan the cheapest way to the Airfield.",
+  "explain": "Dijkstra repeatedly settles the unsettled district with the smallest tentative distance (the top of the min-heap) and relaxes its streets. With non-negative weights a settled distance can never improve again, so the parent links form a shortest-path tree. A district that is never reached keeps distance infinity.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Every path has a price. Settle the cheapest district first - always."
+    },
+    {
+      "speaker": "Rook",
+      "text": "And a tunnel that costs nothing still counts as a path."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "Waste a single step and my hounds will smell you."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 70,
+      "y": 300,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 240,
+      "y": 110,
+      "label": "Hollow Oak"
+    },
+    {
+      "id": 2,
+      "x": 250,
+      "y": 490,
+      "label": "Moss Bridge"
+    },
+    {
+      "id": 3,
+      "x": 450,
+      "y": 300,
+      "label": "Witch Well"
+    },
+    {
+      "id": 4,
+      "x": 630,
+      "y": 110,
+      "label": "Ruined Arch"
+    },
+    {
+      "id": 5,
+      "x": 630,
+      "y": 490,
+      "label": "Spider Glen"
+    },
+    {
+      "id": 6,
+      "x": 800,
+      "y": 300,
+      "label": "Centaur Camp"
+    },
+    {
+      "id": 7,
+      "x": 950,
+      "y": 120,
+      "label": "Airfield"
+    },
+    {
+      "id": 8,
+      "x": 950,
+      "y": 520,
+      "label": "Collapsed Mine"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 4
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 2
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": 3
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "weight": 6
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "weight": 9
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "weight": 8
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "weight": 2
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "weight": 4
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "weight": 5
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 0
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "weight": 9
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "weight": 5
+    }
+  ]
+}

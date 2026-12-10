@@ -1,0 +1,139 @@
+{
+  "id": "3.1",
+  "act": 3,
+  "actname": "The Chamber Below",
+  "title": "Build the Tunnel",
+  "type": "KRUSKAL",
+  "concept": "Kruskal's algorithm with Union-Find",
+  "background": "act3",
+  "objective": "Process the tunnels in non-decreasing weight order. Accept a tunnel only if it joins two different groups.",
+  "complexity": "O(E log E) for sorting plus nearly O(1) per Union-Find operation (path compression + union by rank).",
+  "directed": 0,
+  "showweights": 1,
+  "source": 0,
+  "target": 6,
+  "mistakes": 4,
+  "expect_tree": 19,
+  "story": "Beneath the castle, the dungeon chambers are sealed off from each other. Rook must dig a tunnel network that links every chamber using the least total effort - and never wastes a shovel on a loop.",
+  "explain": "Kruskal sorts the edges by weight and adds an edge only when its endpoints lie in different Union-Find sets; otherwise it would close a cycle. After V-1 accepted edges the tree is complete. Equal weights may be processed in either order - any choice still gives a minimum spanning tree with the same total weight.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Cheapest tunnel first. But if both chambers already connect... skip it."
+    },
+    {
+      "speaker": "Rook",
+      "text": "Union-Find will tell me who is already connected."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "Dig all you like. The deeper you go, the closer I get."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 90,
+      "y": 300,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 270,
+      "y": 110,
+      "label": "Crypt"
+    },
+    {
+      "id": 2,
+      "x": 270,
+      "y": 490,
+      "label": "Cellar"
+    },
+    {
+      "id": 3,
+      "x": 480,
+      "y": 300,
+      "label": "Sewer Gate"
+    },
+    {
+      "id": 4,
+      "x": 690,
+      "y": 110,
+      "label": "Catacomb"
+    },
+    {
+      "id": 5,
+      "x": 690,
+      "y": 490,
+      "label": "Cistern"
+    },
+    {
+      "id": 6,
+      "x": 900,
+      "y": 300,
+      "label": "Dungeon Exit"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 4
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 3
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "weight": 5
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": 3
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "weight": 4
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "weight": 6
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "weight": 2
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "weight": 5
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "weight": 7
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "weight": 5
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 3
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": 4
+    }
+  ]
+}

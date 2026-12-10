@@ -1,0 +1,116 @@
+{
+  "id": "5.2",
+  "act": 5,
+  "actname": "The Final Vault",
+  "title": "Escape Capacity",
+  "type": "FLOW",
+  "concept": "Maximum flow with Edmonds-Karp and the max-flow / min-cut theorem",
+  "background": "act5",
+  "objective": "For every BFS augmenting path, find its bottleneck. Then select the minimum cut that limits the escape.",
+  "complexity": "O(V x E^2): at most O(V x E) BFS augmentations, each O(E).",
+  "directed": 1,
+  "showweights": 0,
+  "showcapacity": 1,
+  "source": 0,
+  "target": 5,
+  "mistakes": 4,
+  "expect_flow": 10,
+  "story": "The whole crew must escape with the treasure before dawn. Every one-way corridor can only carry so many people per minute. Push as many as possible from the Vault to the Airfield - and prove nobody could push more.",
+  "explain": "Edmonds-Karp repeatedly finds a shortest augmenting path with BFS in the residual graph, where a forward edge has capacity minus flow left and a reverse edge can cancel existing flow. It pushes the bottleneck amount until no path exists. The districts still reachable then form the source side of a minimum cut, whose capacity equals the maximum flow.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Shortest escape routes first - BFS finds them in the residual network."
+    },
+    {
+      "speaker": "Rook",
+      "text": "And if a corridor is already full, we can cancel flow along the reverse road."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "My guards hold the narrowest doors. Prove you used every last one."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 80,
+      "y": 300,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 290,
+      "y": 120,
+      "label": "North Gate"
+    },
+    {
+      "id": 2,
+      "x": 520,
+      "y": 300,
+      "label": "Bell Tower"
+    },
+    {
+      "id": 3,
+      "x": 290,
+      "y": 480,
+      "label": "South Gate"
+    },
+    {
+      "id": 4,
+      "x": 720,
+      "y": 110,
+      "label": "Moat Dock"
+    },
+    {
+      "id": 5,
+      "x": 920,
+      "y": 300,
+      "label": "Airfield"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 0,
+      "capacity": 6
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "weight": 0,
+      "capacity": 4
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "weight": 0,
+      "capacity": 7
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "weight": 0,
+      "capacity": 5
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "weight": 0,
+      "capacity": 5
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "weight": 0,
+      "capacity": 3
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": 0,
+      "capacity": 4
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "3.2",
+  "act": 3,
+  "actname": "The Chamber Below",
+  "title": "Power the District",
+  "type": "PRIM",
+  "concept": "Prim's algorithm with a binary min-heap",
+  "background": "act3",
+  "objective": "Grow a minimum spanning tree from the Vault by always choosing the cheapest crossing line.",
+  "complexity": "O(E log V) with a binary heap (lazy deletion) and adjacency lists.",
+  "directed": 0,
+  "showweights": 1,
+  "source": 0,
+  "target": 6,
+  "mistakes": 4,
+  "expect_tree": 21,
+  "story": "The torches of the lower halls are dead. Rook lights the rune generator in the Vault and must run power lines outward - one chamber at a time, always along the cheapest line that reaches a dark chamber.",
+  "explain": "Prim grows one tree from a start vertex. At every step it adds the cheapest edge crossing the cut between the tree and the rest of the graph (the cut property guarantees this edge belongs to some MST). The heap stores candidate edges; outdated entries whose both ends are already in the tree are popped and discarded.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Start at the Vault and grow outwards, like ivy."
+    },
+    {
+      "speaker": "Rook",
+      "text": "Always the cheapest line that reaches a dark chamber."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "Every torch you light shows me where you are."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 90,
+      "y": 300,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 280,
+      "y": 110,
+      "label": "Forge"
+    },
+    {
+      "id": 2,
+      "x": 280,
+      "y": 490,
+      "label": "Alchemy Lab"
+    },
+    {
+      "id": 3,
+      "x": 500,
+      "y": 300,
+      "label": "Rune Hall"
+    },
+    {
+      "id": 4,
+      "x": 710,
+      "y": 110,
+      "label": "Torch Gallery"
+    },
+    {
+      "id": 5,
+      "x": 710,
+      "y": 490,
+      "label": "Echo Pit"
+    },
+    {
+      "id": 6,
+      "x": 910,
+      "y": 300,
+      "label": "Iron Gate"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 3
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 5
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": 4
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "weight": 2
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "weight": 7
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "weight": 6
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "weight": 3
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "weight": 8
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "weight": 4
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 9
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": 5
+    }
+  ]
+}

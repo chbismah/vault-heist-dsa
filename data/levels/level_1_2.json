@@ -1,0 +1,143 @@
+{
+  "id": "1.2",
+  "act": 1,
+  "actname": "The Grand Entrance",
+  "title": "Scout the Districts",
+  "type": "SCOUT",
+  "concept": "BFS, DFS, connected components and undirected cycle detection",
+  "background": "act1",
+  "objective": "Choose the next district for BFS and DFS, count the connected components and find the loop.",
+  "complexity": "BFS O(V+E), DFS O(V+E), components O(V+E), cycle detection O(V+E) with adjacency lists.",
+  "directed": 0,
+  "showweights": 0,
+  "source": 0,
+  "target": -1,
+  "mistakes": 4,
+  "expect_count": 2,
+  "expect_cycle_a": 1,
+  "story": "Rook must scout the inner grounds before the Warden's patrols arrive. Some towers cannot be reached at all, and one loop of corridors lets the guards circle forever. Explore by layers (BFS), then dive deep (DFS).",
+  "explain": "BFS removes districts from the FRONT of a FIFO queue, so it explores layer by layer and finds fewest-street routes. DFS takes the TOP of a LIFO stack and dives deep. Repeating a traversal from every unlabelled district counts connected components, and in an undirected graph any street to an already-visited district that is not the parent street closes a cycle.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Two ways to scout, Rook. Ripples on a pond... or a single deep tunnel."
+    },
+    {
+      "speaker": "Rook",
+      "text": "Queue for ripples, stack for tunnels. Got it."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "My guards walk in circles. Find the circle - if you can."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 90,
+      "y": 290,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 250,
+      "y": 120,
+      "label": "Gatehouse"
+    },
+    {
+      "id": 2,
+      "x": 250,
+      "y": 470,
+      "label": "Courtyard"
+    },
+    {
+      "id": 3,
+      "x": 450,
+      "y": 120,
+      "label": "Great Stair"
+    },
+    {
+      "id": 4,
+      "x": 450,
+      "y": 470,
+      "label": "Armory"
+    },
+    {
+      "id": 5,
+      "x": 620,
+      "y": 290,
+      "label": "Clock Tower"
+    },
+    {
+      "id": 6,
+      "x": 780,
+      "y": 450,
+      "label": "Kitchens"
+    },
+    {
+      "id": 7,
+      "x": 790,
+      "y": 110,
+      "label": "Owlery"
+    },
+    {
+      "id": 8,
+      "x": 930,
+      "y": 230,
+      "label": "Bell Tower"
+    },
+    {
+      "id": 9,
+      "x": 930,
+      "y": 420,
+      "label": "Greenhouse"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 1
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": 1
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": 1
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 1
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "weight": 1
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "weight": 1
+    }
+  ]
+}

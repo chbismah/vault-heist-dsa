@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{d1e5fb95-e053-4d50-b4bc-737fe1394015}</ProjectGuid>
+    <RootNamespace>DSD2</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>SFML_STATIC;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-s-d.lib;sfml-window-s-d.lib;sfml-audio-s-d.lib;sfml-system-s-d.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /E /I /Y /Q "$(ProjectDir)assets" "$(OutDir)assets\" &gt;nul
+xcopy /E /I /Y /Q "$(ProjectDir)data" "$(OutDir)data\" &gt;nul
+copy /Y "$(ProjectDir)runtime\openal32.dll" "$(OutDir)" &gt;nul</Command>
+      <Message>Copy assets, level data and openal32.dll next to the game</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>SFML_STATIC;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-s-d.lib;sfml-window-s-d.lib;sfml-audio-s-d.lib;sfml-system-s-d.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /E /I /Y /Q "$(ProjectDir)assets" "$(OutDir)assets\" &gt;nul
+xcopy /E /I /Y /Q "$(ProjectDir)data" "$(OutDir)data\" &gt;nul
+copy /Y "$(ProjectDir)runtime\openal32.dll" "$(OutDir)" &gt;nul</Command>
+      <Message>Copy assets, level data and openal32.dll next to the game</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>SFML_STATIC;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-s.lib;sfml-window-s.lib;sfml-audio-s.lib;sfml-system-s.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /E /I /Y /Q "$(ProjectDir)assets" "$(OutDir)assets\" &gt;nul
+xcopy /E /I /Y /Q "$(ProjectDir)data" "$(OutDir)data\" &gt;nul
+copy /Y "$(ProjectDir)runtime\openal32.dll" "$(OutDir)" &gt;nul</Command>
+      <Message>Copy assets, level data and openal32.dll next to the game</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>SFML_STATIC;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-s.lib;sfml-window-s.lib;sfml-audio-s.lib;sfml-system-s.lib;opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;openal32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions>/ignore:4099 %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /E /I /Y /Q "$(ProjectDir)assets" "$(OutDir)assets\" &gt;nul
+xcopy /E /I /Y /Q "$(ProjectDir)data" "$(OutDir)data\" &gt;nul
+copy /Y "$(ProjectDir)runtime\openal32.dll" "$(OutDir)" &gt;nul</Command>
+      <Message>Copy assets, level data and openal32.dll next to the game</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\logic\AlgoResult.cpp" />
+    <ClCompile Include="src\logic\AlgoStep.cpp" />
+    <ClCompile Include="src\logic\CutAlgorithms.cpp" />
+    <ClCompile Include="src\logic\FlowAlgorithms.cpp" />
+    <ClCompile Include="src\logic\Graph.cpp" />
+    <ClCompile Include="src\logic\IntList.cpp" />
+    <ClCompile Include="src\logic\IntQueue.cpp" />
+    <ClCompile Include="src\logic\IntStack.cpp" />
+    <ClCompile Include="src\logic\LevelData.cpp" />
+    <ClCompile Include="src\logic\JsonReader.cpp" />
+    <ClCompile Include="src\logic\LevelManager.cpp" />
+    <ClCompile Include="src\logic\MinHeap.cpp" />
+    <ClCompile Include="src\logic\MissionPhase.cpp" />
+    <ClCompile Include="src\logic\MissionSession.cpp" />
+    <ClCompile Include="src\logic\OrderAlgorithms.cpp" />
+    <ClCompile Include="src\logic\PathAlgorithms.cpp" />
+    <ClCompile Include="src\logic\SaveManager.cpp" />
+    <ClCompile Include="src\logic\ScoreManager.cpp" />
+    <ClCompile Include="src\logic\SpanningTreeAlgorithms.cpp" />
+    <ClCompile Include="src\logic\StepList.cpp" />
+    <ClCompile Include="src\logic\TraversalAlgorithms.cpp" />
+    <ClCompile Include="src\logic\UnionFind.cpp" />
+    <ClCompile Include="src\logic\ValidationReport.cpp" />
+    <ClCompile Include="src\logic\Validator.cpp" />
+    <ClCompile Include="src\controller\GameController.cpp" />
+    <ClCompile Include="src\graphics\AssetManager.cpp" />
+    <ClCompile Include="src\graphics\AudioManager.cpp" />
+    <ClCompile Include="src\graphics\Button.cpp" />
+    <ClCompile Include="src\graphics\GraphRenderer.cpp" />
+    <ClCompile Include="src\graphics\ParticleSystem.cpp" />
+    <ClCompile Include="src\graphics\Slider.cpp" />
+    <ClCompile Include="src\graphics\SpriteAnimation.cpp" />
+    <ClCompile Include="src\graphics\StatePanel.cpp" />
+    <ClCompile Include="src\graphics\UiPainter.cpp" />
+    <ClCompile Include="src\screens\BriefingScreen.cpp" />
+    <ClCompile Include="src\screens\FinaleScreen.cpp" />
+    <ClCompile Include="src\screens\HowToScreen.cpp" />
+    <ClCompile Include="src\screens\IntroScreen.cpp" />
+    <ClCompile Include="src\screens\LevelScreen.cpp" />
+    <ClCompile Include="src\screens\MapScreen.cpp" />
+    <ClCompile Include="src\screens\MenuScreen.cpp" />
+    <ClCompile Include="src\screens\ResultScreen.cpp" />
+    <ClCompile Include="src\screens\SettingsOverlay.cpp" />
+    <ClCompile Include="src\App.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="tests\AlgorithmTests.cpp">
+      <ExcludedFromBuild>true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="tests\CampaignTests.cpp">
+      <ExcludedFromBuild>true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="tests\EvidenceWriter.cpp">
+      <ExcludedFromBuild>true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="tests\TestMain.cpp">
+      <ExcludedFromBuild>true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="tests\TestRunner.cpp">
+      <ExcludedFromBuild>true</ExcludedFromBuild>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\logic\AlgoResult.h" />
+    <ClInclude Include="src\logic\AlgoStep.h" />
+    <ClInclude Include="src\logic\CutAlgorithms.h" />
+    <ClInclude Include="src\logic\FlowAlgorithms.h" />
+    <ClInclude Include="src\logic\Graph.h" />
+    <ClInclude Include="src\logic\IntList.h" />
+    <ClInclude Include="src\logic\IntQueue.h" />
+    <ClInclude Include="src\logic\IntStack.h" />
+    <ClInclude Include="src\logic\LevelData.h" />
+    <ClInclude Include="src\logic\JsonReader.h" />
+    <ClInclude Include="src\logic\LevelManager.h" />
+    <ClInclude Include="src\logic\MinHeap.h" />
+    <ClInclude Include="src\logic\MissionPhase.h" />
+    <ClInclude Include="src\logic\MissionSession.h" />
+    <ClInclude Include="src\logic\OrderAlgorithms.h" />
+    <ClInclude Include="src\logic\PathAlgorithms.h" />
+    <ClInclude Include="src\logic\SaveManager.h" />
+    <ClInclude Include="src\logic\ScoreManager.h" />
+    <ClInclude Include="src\logic\SpanningTreeAlgorithms.h" />
+    <ClInclude Include="src\logic\StepList.h" />
+    <ClInclude Include="src\logic\TraversalAlgorithms.h" />
+    <ClInclude Include="src\logic\UnionFind.h" />
+    <ClInclude Include="src\logic\ValidationReport.h" />
+    <ClInclude Include="src\logic\Validator.h" />
+    <ClInclude Include="src\controller\GameController.h" />
+    <ClInclude Include="src\graphics\AssetManager.h" />
+    <ClInclude Include="src\graphics\AudioManager.h" />
+    <ClInclude Include="src\graphics\Button.h" />
+    <ClInclude Include="src\graphics\GraphRenderer.h" />
+    <ClInclude Include="src\graphics\ParticleSystem.h" />
+    <ClInclude Include="src\graphics\Slider.h" />
+    <ClInclude Include="src\graphics\SpriteAnimation.h" />
+    <ClInclude Include="src\graphics\StatePanel.h" />
+    <ClInclude Include="src\graphics\UiPainter.h" />
+    <ClInclude Include="src\screens\BriefingScreen.h" />
+    <ClInclude Include="src\screens\FinaleScreen.h" />
+    <ClInclude Include="src\screens\HowToScreen.h" />
+    <ClInclude Include="src\screens\IntroScreen.h" />
+    <ClInclude Include="src\screens\LevelScreen.h" />
+    <ClInclude Include="src\screens\MapScreen.h" />
+    <ClInclude Include="src\screens\MenuScreen.h" />
+    <ClInclude Include="src\screens\ResultScreen.h" />
+    <ClInclude Include="src\screens\SettingsOverlay.h" />
+    <ClInclude Include="src\App.h" />
+    <ClInclude Include="tests\AlgorithmTests.h" />
+    <ClInclude Include="tests\CampaignTests.h" />
+    <ClInclude Include="tests\EvidenceWriter.h" />
+    <ClInclude Include="tests\TestRunner.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="data\levels\level_1_1.json" />
+    <None Include="data\levels\level_1_2.json" />
+    <None Include="data\levels\level_2_1.json" />
+    <None Include="data\levels\level_2_2.json" />
+    <None Include="data\levels\level_3_1.json" />
+    <None Include="data\levels\level_3_2.json" />
+    <None Include="data\levels\level_4_1.json" />
+    <None Include="data\levels\level_4_2.json" />
+    <None Include="data\levels\level_5_1.json" />
+    <None Include="data\levels\level_5_2.json" />
+    <None Include="CODE_EXPLANATION.md" />
+    <None Include="README.md" />
+    <None Include="docs\EXECUTION_EVIDENCE.md" />
+    <None Include="docs\TEST_REPORT.md" />
+    <None Include="tools\build_assets.py" />
+    <None Include="tools\make_audio.py" />
+    <None Include="tools\update_vs_project.py" />
+    <None Include="tools\build_tests.bat" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,143 @@
+{
+  "id": "4.1",
+  "act": 4,
+  "actname": "The Astronomy Tower",
+  "title": "Schedule the Heist",
+  "type": "KAHN",
+  "concept": "Topological sort with Kahn's algorithm",
+  "background": "act4",
+  "objective": "Schedule any ready task (in-degree 0) each turn. When the plan changes, report if no order exists.",
+  "complexity": "O(V + E): every task enters the queue once and every arrow is removed once.",
+  "directed": 1,
+  "showweights": 0,
+  "source": 0,
+  "target": -1,
+  "mistakes": 4,
+  "expect_cycle_a": 0,
+  "expect_cycle_b": 1,
+  "story": "Up in the observatory, the crew plans the second job. Some tasks must wait for others: no vault opens before the wards fall. Then the goblin banker adds one more rule - and the plan may become impossible.",
+  "explain": "Kahn's algorithm repeatedly outputs a vertex with in-degree 0 and deletes its outgoing edges. Any ready vertex is a valid choice, so a DAG usually has many topological orders. If the queue empties before all V vertices are output, the remaining vertices all wait on each other: the graph contains a directed cycle.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "A task is ready when nothing still points into it."
+    },
+    {
+      "speaker": "Rook",
+      "text": "Many orders can work. I only need one that keeps every arrow pointing forward."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "And if the arrows chase their own tails? Then your plan is dust."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 90,
+      "y": 140,
+      "label": "Scout Tower"
+    },
+    {
+      "id": 1,
+      "x": 90,
+      "y": 450,
+      "label": "Forge Key"
+    },
+    {
+      "id": 2,
+      "x": 320,
+      "y": 90,
+      "label": "Bribe Guard"
+    },
+    {
+      "id": 3,
+      "x": 320,
+      "y": 340,
+      "label": "Map Wards"
+    },
+    {
+      "id": 4,
+      "x": 540,
+      "y": 220,
+      "label": "Break Wards"
+    },
+    {
+      "id": 5,
+      "x": 720,
+      "y": 360,
+      "label": "Open Vault"
+    },
+    {
+      "id": 6,
+      "x": 910,
+      "y": 170,
+      "label": "Grab Loot"
+    },
+    {
+      "id": 7,
+      "x": 910,
+      "y": 490,
+      "label": "Fly Out"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 1
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": 1
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 5,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": 1
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "weight": 1
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "weight": 1
+    }
+  ],
+  "extra": [
+    {
+      "from": 6,
+      "to": 2,
+      "weight": 1
+    }
+  ]
+}

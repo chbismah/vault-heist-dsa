@@ -1,0 +1,149 @@
+{
+  "id": "2.2",
+  "act": 2,
+  "actname": "The Forbidden Forest",
+  "title": "Toll Trap",
+  "type": "BELLMAN_FORD",
+  "concept": "Bellman-Ford, negative edges and negative cycle detection",
+  "background": "act2",
+  "objective": "Relax the roads in the first pass, finish the passes, then detect the negative cycle when the trap opens.",
+  "complexity": "O(V x E): at most V-1 relaxation passes over all E roads, plus one check pass.",
+  "directed": 1,
+  "showweights": 1,
+  "source": 0,
+  "target": 5,
+  "mistakes": 5,
+  "expect_cost": 5,
+  "expect_cycle_a": 0,
+  "expect_cycle_b": 1,
+  "story": "Smugglers run the one-way forest roads. Some tolls are negative - bribes that PAY you to pass. Dijkstra breaks here, so Rook relaxes every road in passes. Deep in the woods a cursed loop of roads pays out forever...",
+  "explain": "Bellman-Ford relaxes every edge V-1 times, which is enough for any shortest path of at most V-1 edges, even with negative weights. If an edge can still be relaxed in an extra pass, a negative cycle is reachable from the source. A negative cycle that the source cannot reach is never touched, so it is not reported. Heat in this mission is a separate non-negative mistake penalty - the algorithm's weights are never changed.",
+  "lines": [
+    {
+      "speaker": "Pip",
+      "text": "Negative tolls! Dijkstra would trust the wrong road. Relax them ALL, pass after pass."
+    },
+    {
+      "speaker": "Rook",
+      "text": "And if a road still improves after V-1 passes..."
+    },
+    {
+      "speaker": "The Warden",
+      "text": "...then you are caught in my cursed loop forever."
+    }
+  ],
+  "vertices": [
+    {
+      "id": 0,
+      "x": 70,
+      "y": 300,
+      "label": "Vault"
+    },
+    {
+      "id": 1,
+      "x": 260,
+      "y": 110,
+      "label": "Toll Gate"
+    },
+    {
+      "id": 2,
+      "x": 260,
+      "y": 480,
+      "label": "Old Mill"
+    },
+    {
+      "id": 3,
+      "x": 470,
+      "y": 300,
+      "label": "Smugglers Den"
+    },
+    {
+      "id": 4,
+      "x": 680,
+      "y": 110,
+      "label": "Ferry"
+    },
+    {
+      "id": 5,
+      "x": 900,
+      "y": 230,
+      "label": "Airfield"
+    },
+    {
+      "id": 6,
+      "x": 640,
+      "y": 500,
+      "label": "Cursed Shrine"
+    },
+    {
+      "id": 7,
+      "x": 880,
+      "y": 500,
+      "label": "Hex Stone"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1,
+      "weight": 6
+    },
+    {
+      "from": 0,
+      "to": 2,
+      "weight": 4
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "weight": -2
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "weight": 3
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "weight": 5
+    },
+    {
+      "from": 1,
+      "to": 4,
+      "weight": 4
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "weight": -3
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "weight": 7
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "weight": -4
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "weight": 2
+    }
+  ],
+  "extra": [
+    {
+      "from": 4,
+      "to": 6,
+      "weight": 1
+    }
+  ]
+}
