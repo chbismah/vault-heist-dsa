@@ -433,3 +433,15 @@ FodyWeavers.xsd
 /src.zip
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Project-specific build output
+/build/
+/x64/
+/lib/Debug/
+
+# Local game data
+/savegame.txt
+/settings.txt
+
+# Duplicate archive
+/src.zip
