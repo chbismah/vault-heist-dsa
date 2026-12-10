@@ -445,3 +445,20 @@ FodyWeavers.xsd
 
 # Duplicate archive
 /src.zip
+# Build outputs
+/Debug/
+/Release/
+/build/
+/x64/
+/lib/Debug/
+
+# Visual Studio user settings
+*.vcxproj.user
+.vs/
+
+# Local game data
+/savegame.txt
+/settings.txt
+
+# Duplicate archive
+/src.zip
