@@ -422,5 +422,14 @@ FodyWeavers.xsd
 *.msm
 *.msp
 
+# Project-specific build folders
+/build/
+/x64/
+
+# Generated test executables
+*.exe
+
+# Duplicate archive
+/src.zip
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
